@@ -16,6 +16,7 @@ Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 ZMQ = "c2297ded-f4af-51ae-bb23-16f91089e4e1"
 
 [compat]
+Dates = "<0.0.1, 1.6"
 JuliaWebAPI = "0.6"
 Reexport = "1"
 ZMQ = "1.2"
